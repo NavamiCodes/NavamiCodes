@@ -7,7 +7,7 @@
 - 🌱 Currently learning: data analysis, machine learning, application development
 - 💼 Open to **internships / alternance** in data & AI
 - 🗣️ Malayalam · English · German · French (learning)
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/navami-vijayan)
 
 ---
 
