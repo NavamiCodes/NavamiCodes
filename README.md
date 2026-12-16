@@ -28,7 +28,7 @@
 
 | Project | What it does | Tools |
 |---|---|---|
-| [🇮🇳→🇫🇷 Malayalam → French Tutor](https://github.com/NavamiCodes/malayalam-french-tutor) | AI app that translates Malayalam into French and English, with French audio, an everyday phrasebook and a practice quiz | Python, NLLB-200 (Hugging Face Transformers), Gradio, gTTS, Pandas |
+| [🇮🇳→🇫🇷 Malayalam → French Tutor](https://github.com/NavamiCodes/malayalam-french-tutor) | AI app that translates Malayalam into French and English, with French audio, an everyday phrasebook and a practice quiz | NLLB-200 AI model, Transformers.js, JavaScript, Python, Gradio · [▶ Live app](https://navamicodes.github.io/malayalam-french-tutor/) |
 
 ---
 
