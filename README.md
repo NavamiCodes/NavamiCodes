@@ -28,9 +28,7 @@
 
 | Project | What it does | Tools |
 |---|---|---|
-| [Customer Data Analysis](https://github.com/NavamiCodes/customer-data-analysis) | Cleaning and exploring client data, with charts and key findings | Python, Pandas, Matplotlib |
-| [Tech Watch Dashboard](https://github.com/NavamiCodes/tech-watch) | Tracking innovation news on a tech company | Python, RSS, Inoreader |
-| [My App Project](https://github.com/NavamiCodes/app-project) | A small app built in my Application Development course | Add tools |
+| [🇮🇳→🇫🇷 Malayalam → French Tutor](https://github.com/NavamiCodes/malayalam-french-tutor) | AI app that translates Malayalam into French and English, with French audio, an everyday phrasebook and a practice quiz | Python, NLLB-200 (Hugging Face Transformers), Gradio, gTTS, Pandas |
 
 ---
 
